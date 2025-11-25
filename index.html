@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta • Forbice • Sasso — Gioca vs AI</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Gioca a Carta Forbice Sasso contro un'AI casuale.">
+</head>
+<body>
+  <div class="app">
+    <h1>Carta • Forbice • Sasso</h1>
+
+    <div class="scoreboard">
+      <div>Tu: <span id="player-score">0</span></div>
+      <div>AI: <span id="ai-score">0</span></div>
+      <div>Pareggi: <span id="ties">0</span></div>
+    </div>
+
+    <div class="choices">
+      <button class="choice" data-choice="carta">✋<span>Carta</span></button>
+      <button class="choice" data-choice="forbice">✌️<span>Forbice</span></button>
+      <button class="choice" data-choice="sasso">✊<span>Sasso</span></button>
+    </div>
+
+    <div id="result" class="result">Scegli una mossa per iniziare</div>
+
+    <div class="controls">
+      <button id="reset">Reset</button>
+    </div>
+
+    <footer>AI casuale — semplice gioco dimostrativo</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
